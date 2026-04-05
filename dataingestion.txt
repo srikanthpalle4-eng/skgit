@@ -1,2 +1,5 @@
 hey,im learning git in this file
 master here
+
+
+i am fixing this bug.
